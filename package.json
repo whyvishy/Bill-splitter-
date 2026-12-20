@@ -1,0 +1,12 @@
+{
+  "name": "bill-splitter",
+  "version": "1.0.0",
+  "description": "Split a shared bill unevenly among named people.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "validate": "npx --yes html-validate index.html"
+  },
+  "license": "MIT",
+  "author": "pastbologanesh0101"
+}

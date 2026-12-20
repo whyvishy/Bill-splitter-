@@ -1,0 +1,7 @@
+/* Minimal, project-wide reset */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img, svg, canvas { max-width: 100%; display: block; }
+button { font: inherit; }
+a { text-decoration: none; }
+ul, ol { margin: 0; padding: 0; }

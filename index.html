@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bill Splitter</title>
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="card" style="">
+<h1>Bill Splitter</h1>
+<p class="desc">Split a shared bill unevenly among named people.</p>
+
+<div class="row"><input id="name" placeholder="Name"><input id="amt" type="number" placeholder="Amount owed" style="flex:0 0 140px"></div>
+<button onclick="add()">Add Person</button>
+<ul id="list" style="list-style:none;padding:0;margin-top:12px"></ul>
+<div class="result" id="total" style="font-weight:700"></div>
+
+<footer>Vanilla HTML / CSS / JS — no build step, no dependencies.</footer>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
